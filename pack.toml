@@ -1,0 +1,13 @@
+name = "pwpp modified"
+author = "Damian"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "0eb59f96f8196b4e4e0aea855849dd5e0d41986951adad09780c48b3951d17d4"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.209"
